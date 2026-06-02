@@ -6,3 +6,4 @@ created during the workshop.
 
 ## About Me
 My name is **Hasira**
+I am learning Github
